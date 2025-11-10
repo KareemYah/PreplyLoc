@@ -1,0 +1,55 @@
+{
+  "hero": {
+    "title": "Find expert tutors near you",
+    "subtitle": "Book live lessons with vetted tutors in English, Hebrew, and Spanish.",
+    "cta": "Explore tutors",
+    "secondaryCta": "Become a tutor",
+    "scheduleHeading": "Schedule your first lesson",
+    "scheduleCta": "Search",
+    "inputs": {
+      "language": "Language",
+      "subject": "Subject",
+      "date": "Preferred date"
+    }
+  },
+  "features": {
+    "title": "Why PreplyLoc",
+    "items": [
+      { "title": "Verified tutors", "description": "All tutors pass identity and teaching checks." },
+      { "title": "Local payments", "description": "Pay with Stripe, Pelecard, or Tranzila in your currency." },
+      { "title": "Built-in classroom", "description": "Attend lessons with video, notes, and whiteboard." }
+    ]
+  },
+  "tutors": {
+    "filters": {
+      "price": "Price per hour",
+      "language": "Language",
+      "availability": "Availability"
+    },
+    "book": "Book lesson"
+  },
+  "booking": {
+    "title": "Book lesson",
+    "selectSlot": "Select available slot",
+    "payment": "Proceed to payment"
+  },
+  "payment": {
+    "title": "Payment",
+    "providerLabel": "Choose payment provider",
+    "pay": "Confirm and pay"
+  },
+  "dashboard": {
+    "upcomingLessons": "Upcoming lessons",
+    "earnings": "Earnings",
+    "students": "Students"
+  },
+  "messaging": {
+    "title": "Messages",
+    "send": "Send"
+  },
+  "classroom": {
+    "title": "Lesson classroom",
+    "join": "Join lesson",
+    "notesPlaceholder": "Type lesson notes here"
+  }
+}

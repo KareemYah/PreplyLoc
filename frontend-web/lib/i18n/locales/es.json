@@ -1,0 +1,55 @@
+{
+  "hero": {
+    "title": "Encuentra tutores expertos cerca de ti",
+    "subtitle": "Reserva clases en vivo con tutores verificados en inglés, hebreo y español.",
+    "cta": "Explorar tutores",
+    "secondaryCta": "Ser tutor",
+    "scheduleHeading": "Programa tu primera clase",
+    "scheduleCta": "Buscar",
+    "inputs": {
+      "language": "Idioma",
+      "subject": "Materia",
+      "date": "Fecha preferida"
+    }
+  },
+  "features": {
+    "title": "Por qué PreplyLoc",
+    "items": [
+      { "title": "Tutores verificados", "description": "Todos los tutores pasan verificaciones de identidad y docencia." },
+      { "title": "Pagos locales", "description": "Paga con Stripe, Pelecard o Tranzila en tu moneda." },
+      { "title": "Aula integrada", "description": "Asiste a clases con video, notas y pizarra." }
+    ]
+  },
+  "tutors": {
+    "filters": {
+      "price": "Precio por hora",
+      "language": "Idioma",
+      "availability": "Disponibilidad"
+    },
+    "book": "Reservar clase"
+  },
+  "booking": {
+    "title": "Reservar clase",
+    "selectSlot": "Selecciona un horario disponible",
+    "payment": "Proceder al pago"
+  },
+  "payment": {
+    "title": "Pago",
+    "providerLabel": "Elige proveedor de pago",
+    "pay": "Confirmar y pagar"
+  },
+  "dashboard": {
+    "upcomingLessons": "Próximas clases",
+    "earnings": "Ingresos",
+    "students": "Estudiantes"
+  },
+  "messaging": {
+    "title": "Mensajes",
+    "send": "Enviar"
+  },
+  "classroom": {
+    "title": "Aula de la clase",
+    "join": "Unirse a la clase",
+    "notesPlaceholder": "Escribe notas de la clase aquí"
+  }
+}
