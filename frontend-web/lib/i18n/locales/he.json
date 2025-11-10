@@ -1,0 +1,55 @@
+{
+  "hero": {
+    "title": "מצאו מורים מומחים קרוב אליכם",
+    "subtitle": "קבעו שיעורים חיים עם מורים מאומתים באנגלית, עברית וספרדית.",
+    "cta": "גלו מורים",
+    "secondaryCta": "הפכו למורים",
+    "scheduleHeading": "תזמנו שיעור ראשון",
+    "scheduleCta": "חיפוש",
+    "inputs": {
+      "language": "שפה",
+      "subject": "מקצוע",
+      "date": "תאריך מועדף"
+    }
+  },
+  "features": {
+    "title": "למה PreplyLoc",
+    "items": [
+      { "title": "מורים מאומתים", "description": "כל המורים עוברים בדיקות זהות ופדגוגיה." },
+      { "title": "תשלומים מקומיים", "description": "שלמו ב-Stripe, פלקרד או טרנזילה במטבע שלכם." },
+      { "title": "כיתת לימוד מובנית", "description": "השתתפו בשיעורים עם וידאו, הערות ולוח לבן." }
+    ]
+  },
+  "tutors": {
+    "filters": {
+      "price": "מחיר לשעה",
+      "language": "שפה",
+      "availability": "זמינות"
+    },
+    "book": "קבעו שיעור"
+  },
+  "booking": {
+    "title": "קביעת שיעור",
+    "selectSlot": "בחרו מועד פנוי",
+    "payment": "המשיכו לתשלום"
+  },
+  "payment": {
+    "title": "תשלום",
+    "providerLabel": "בחרו ספק תשלום",
+    "pay": "אישור ותשלום"
+  },
+  "dashboard": {
+    "upcomingLessons": "שיעורים קרובים",
+    "earnings": "הכנסות",
+    "students": "תלמידים"
+  },
+  "messaging": {
+    "title": "הודעות",
+    "send": "שלח"
+  },
+  "classroom": {
+    "title": "כיתת שיעור",
+    "join": "הצטרפו לשיעור",
+    "notesPlaceholder": "כתבו הערות שיעור כאן"
+  }
+}
